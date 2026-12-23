@@ -9,7 +9,7 @@
    Публичный — тогда GitHub Pages будет бесплатным.
 
 2. Загрузи в репозиторий **всю папку `docs`** так, чтобы в корне репозитория
-   оказалась папка `docs`, а внутри неё — `index.html`, `LiftBook_3-6.apk`,
+   оказалась папка `docs`, а внутри неё — `index.html`, `LiftBook_3-7.apk`,
    `img/`, `fonts/`.
 
    В веб-интерфейсе GitHub: **Add file → Upload files**, перетащи папку `docs`
@@ -21,7 +21,7 @@
    liftbook/                  ← репозиторий
    └── docs/
        ├── index.html        ← главная страница
-       ├── LiftBook_3-6.apk
+       ├── LiftBook_3-7.apk
        ├── apk.sha256
        ├── 404.html
        ├── .nojekyll
@@ -51,7 +51,7 @@ https://kalser.github.io/liftbook/
 
 ## Если браузер не даёт перетащить папку
 
-Загрузи **содержимое** папки `docs` (файлы `index.html`, `LiftBook_3-6.apk`,
+Загрузи **содержимое** папки `docs` (файлы `index.html`, `LiftBook_3-7.apk`,
 `img/`, `fonts/`, `.nojekyll` и остальные) в корень репозитория. Тогда в
 настройках Pages выбери папку `/ (root)` вместо `/docs`. Результат тот же.
 
@@ -143,8 +143,8 @@ https://kalser.github.io/liftbook/
 ## Что внутри
 
 - `index.html` — сам сайт, без внешних зависимостей.
-- `LiftBook_3-6.apk` — release-сборка LiftBook 3.6 с ручным выбором фазы и звуковым сигналом окончания отдыха.
-- `apk.sha256` — контрольная сумма SHA-256 файла `LiftBook_3-6.apk`.
+- `LiftBook_3-7.apk` — release-сборка LiftBook 3.7 с ручным выбором фазы и звуковым сигналом окончания отдыха.
+- `apk.sha256` — контрольная сумма SHA-256 файла `LiftBook_3-7.apk`.
   На странице есть отдельный блок, который объясняет, зачем она нужна и как
   сверить файл на Windows, macOS, Linux или Android.
 - `fonts/Neucha.ttf` — рукописный шрифт для обычных тем.
@@ -166,7 +166,7 @@ python3 -m http.server 8000
 
 1. Собрать APK: `./gradlew assembleRelease`.
 2. Скопировать `app/build/outputs/apk/release/app-release.apk` в
-   `docs/LiftBook_<мажор>-<минор>.apk` (сейчас — `LiftBook_3-6.apk`).
+   `docs/LiftBook_<мажор>-<минор>.apk` (сейчас — `LiftBook_3-7.apk`).
 3. Обновить ссылки, версию и SHA-256 в `index.html`.
 4. Пересчитать сумму:
 
